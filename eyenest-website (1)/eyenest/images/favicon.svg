@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="10" fill="#0d1e3d"/>
+  <defs>
+    <radialGradient id="f-iris" cx="40%" cy="38%" r="60%">
+      <stop offset="0%" style="stop-color:#90caf9"/>
+      <stop offset="45%" style="stop-color:#1976d2"/>
+      <stop offset="100%" style="stop-color:#0d47a1"/>
+    </radialGradient>
+  </defs>
+  <!-- Wings -->
+  <path d="M32,22 Q20,12 6,10 Q16,18 28,24 Z" fill="#1565c0" opacity="0.85"/>
+  <path d="M32,22 Q44,12 58,10 Q48,18 36,24 Z" fill="#1565c0" opacity="0.85"/>
+  <!-- Eye -->
+  <path d="M10,32 Q20,18 32,18 Q44,18 54,32 Q44,46 32,46 Q20,46 10,32 Z" fill="white"/>
+  <circle cx="32" cy="32" r="10" fill="url(#f-iris)"/>
+  <circle cx="32" cy="32" r="4.5" fill="#0a1628"/>
+  <circle cx="29" cy="29" r="2.2" fill="white" opacity="0.9"/>
+  <!-- Nest -->
+  <path d="M16,40 Q20,50 32,52 Q44,50 48,40" fill="none" stroke="#00bcd4" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M20,42 Q24,52 32,54 Q40,52 44,42" fill="none" stroke="#26c6da" stroke-width="1.3" stroke-linecap="round" opacity="0.7"/>
+</svg>
